@@ -10,7 +10,7 @@ GitHub Pages source for `YiwenChenXXX.github.io`, using Jekyll with a custom aca
 | `_data/profile.yml` | Major, concentration, minor, project summaries, GitHub link |
 | `projects/*.md` | Detailed research and coursework pages |
 | `_config.yml` | Name, description, site URL |
-| `assets/css/style.scss` | Fonts, colors, spacing, responsive layout |
+| `assets/css/style.css` | Fonts, colors, spacing, responsive layout |
 | `Gemfile` | GitHub Pages dependencies for local builds |
 
 ## First upload
