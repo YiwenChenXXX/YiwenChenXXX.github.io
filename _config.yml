@@ -1,0 +1,10 @@
+title: Yiwen Chen
+description: Mathematics, applied statistics, and machine learning at Georgia Tech.
+url: "https://yiwenchenxxx.github.io"
+baseurl: ""
+lang: en-US
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: pretty
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

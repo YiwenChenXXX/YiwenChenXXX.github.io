@@ -1,0 +1,29 @@
+name: Yiwen Chen
+alias: Fiona
+institution: Georgia Institute of Technology
+major: Mathematics
+concentration: Mathematical Foundations in Data Science
+minor: Computing and Artificial Intelligence
+github: https://github.com/YiwenChenXXX
+location: Atlanta, Georgia
+interests:
+  - Applied statistics
+  - Data science
+  - Machine learning
+projects:
+  - number: "01"
+    category: Undergraduate research
+    title: Mind in Motion
+    summary: A longitudinal analysis workflow for repeated measures of mobility and physical function, from exploratory analysis and missingness assessment to mixed-effects modeling.
+    url: /projects/mind-in-motion/
+    tags: [R, Longitudinal data, Mixed-effects models]
+    mark: "y = Xβ + Zu + ε"
+    caption: Statistical modeling
+  - number: "02"
+    category: Georgia Tech · CS 2110 coursework
+    title: Computer organization & LC-3 programming
+    summary: Digital logic, processor control, and assembly programs connecting instructions to the hardware and memory that execute them.
+    url: /projects/lc3/
+    tags: [LC-3 assembly, Digital logic, Subroutines]
+    mark: FETCH → DECODE
+    caption: Computer organization

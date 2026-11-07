@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">{{ site.data.profile.institution }} · Undergraduate</p>
+<h1>Yiwen Chen<span>Mathematics.<br>Statistics. Data.</span></h1>
+<div class="bio">{{ content }}</div>
+<div class="actions"><a class="button primary" href="#work">Explore selected work ↓</a><a class="button" href="#background">Academic background</a></div>
+</div><aside class="facts" aria-label="Academic profile">
+<div><span>Major</span><strong>{{ site.data.profile.major }}</strong></div>
+<div><span>Concentration</span><strong>{{ site.data.profile.concentration }}</strong></div>
+<div><span>Minor</span><strong>{{ site.data.profile.minor }}</strong></div>
+<div><span>Based in</span><strong>{{ site.data.profile.location }}</strong></div>
+</aside></div></section>
+<section class="section" id="work"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2>Research & projects</h2></div><p>Research and coursework in statistical modeling and computing. Each project page describes my contribution, methods, and the scope of the work.</p></div>
+<div class="project-list">{% for project in site.data.profile.projects %}
+<a class="project-row" href="{{ project.url | relative_url }}"><span class="number">{{ project.number }}</span><div><p class="category">{{ project.category }}</p><h3>{{ project.title }}</h3><p>{{ project.summary }}</p><div class="tags">{% for tag in project.tags %}<span>{{ tag }}</span>{% endfor %}</div><span class="readmore">Project details ↗</span></div><div class="project-mark" aria-hidden="true"><span>{{ project.mark }}</span><small>{{ project.caption }}</small></div></a>
+{% endfor %}</div></div></section>
+<section class="section" id="background"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">02 / Background</p><h2>Education & methods</h2></div><p>A mathematics foundation with research experience in longitudinal data analysis and an interest in machine learning.</p></div>
+<div class="education"><span class="number">Current</span><div><h3>{{ site.data.profile.institution }}</h3><p>Mathematics</p><p>Concentration in {{ site.data.profile.concentration }}<br>Minor in {{ site.data.profile.minor }}</p></div></div>
+<table class="skills"><caption class="sr-only">Technical background</caption><tbody>
+<tr><th scope="row">Programming</th><td>R · C++ · LC-3 assembly</td></tr>
+<tr><th scope="row">Statistical analysis</th><td>Exploratory analysis · Correlation analysis · Mixed-effects models</td></tr>
+<tr><th scope="row">Mathematics</th><td>Linear algebra · Probability · Differential equations · Combinatorics</td></tr>
+<tr><th scope="row">Research communication</th><td>LaTeX / Overleaf · Technical reports · Presentations</td></tr>
+</tbody></table></div></section>
+<section class="section contact" id="contact"><div class="wrap"><div class="section-head"><div><p class="eyebrow">03 / Contact</p><h2>Find me on GitHub</h2></div><div><p>Code, projects, and work in progress.</p><a class="button" href="{{ site.data.profile.github }}">YiwenChenXXX ↗</a></div></div></div></section>
