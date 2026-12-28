@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yiwen Chen | Mathematics at Georgia Tech</title>
+<meta name="description" content="Yiwen Chen studies mathematics at Georgia Tech. Explore her work in biostatistics, computer vision and quantitative finance, or play VEILFALL.">
+<link rel="stylesheet" href="home.css">
+</head>
+<body id="top">
+<nav aria-label="Main"><a class="brand" href="#top" aria-label="Yiwen Chen home">YC<span>.</span></a>
+<a href="#projects">Projects</a><a href="#research">Research</a><a href="#experience">Internships</a><a href="#about">Education</a><a href="#contact">Contact</a></nav>
+<main>
+<header>
+<div class="intro">
+<small>Georgia Tech &nbsp; / &nbsp; Atlanta, GA</small>
+<h1>Yiwen Chen</h1>
+<p class="lead">Hi, I’m Yiwen. You can also call me Fiona.</p>
+<p>I’m studying mathematics at Georgia Tech, with a concentration in <strong>Mathematical Foundations in Data Science</strong> and a minor in <strong>Computing and Artificial Intelligence</strong>.</p>
+<p>I got my start in research at the University of Florida, studying how older adults move in daily life. I’m especially interested in applied statistics and machine learning.</p>
+<div class="links"><a href="mailto:chenyiwen@gatech.edu">Email</a><a href="https://www.linkedin.com/in/yiwenchenxxx/">LinkedIn</a><a href="https://github.com/YiwenChenXXX">GitHub</a></div>
+</div>
+<canvas aria-hidden="true"></canvas>
+</header>
+<section id="projects">
+<h2>Selected projects</h2>
+<div class="pair">
+<article id="receptive">
+<a class="visual paper" href="receptive/index.html" aria-label="Open the Receptive interactive study"><img src="study.png" alt="Grad-CAM and two control masks applied to the same image"></a>
+<small>Computer vision &nbsp; / &nbsp; PyTorch, React</small>
+<h3>Receptive</h3>
+<p>I wanted to know whether a classifier actually relies on the pixels Grad-CAM highlights. My first test surprised me. Hiding scattered pixels at random hurt accuracy more than hiding the highlighted region.</p>
+<p>So I tried moving the same mask across the image. You can switch between the two models and see how much the location matters.</p>
+<div class="links"><a class="action" href="receptive/index.html">Open interactive study</a><a href="Studio.png">Studio preview</a></div>
+<details><summary>How I ran the experiment</summary><p>I used pretrained ResNet-20 and VGG-11 BN models on the same 1,000 CIFAR-10 test images. At 30% masking, the extra accuracy loss relative to the shifted masks was 29.2 percentage points for ResNet-20 and 0.2 for VGG-11 BN.</p><p>The study lets you explore saved predictions and download paired estimates. I run the full PyTorch studio locally to upload new images and compare Grad-CAM, Integrated Gradients and saliency maps.</p></details>
+</article>
+<article id="veilfall">
+<a class="visual" href="game/index.html" aria-label="Open VEILFALL"><img src="game/world.png" alt="The illustrated world map of VEILFALL"><span>VEILFALL</span></a>
+<small>Game development &nbsp; / &nbsp; JavaScript, Canvas</small>
+<h3>VEILFALL</h3>
+<p>The dragon you fight today can defend your town tomorrow. I made a tower defense game where players can take a defeated boss’s powers into their next run.</p>
+<p>In the daily challenge, I wanted players to try a different strategy against exactly the same enemies. I gave rewards and encounters separate random sequences so rerolling one leaves the other alone.</p>
+<div class="links"><a class="action" href="game/index.html">Play VEILFALL</a><a href="https://github.com/YiwenChenXXX/VEILFALL">GitHub source</a></div>
+<details><summary>How to play · English / 简体中文</summary><p>Choose a language, then start an expedition or a daily run. Use 1, 2 or 3 to select a tower and click a + beside the road. Space starts or pauses a wave. Press F to slow enemies. The game works best on desktop.</p></details>
+</article></div>
+</section>
+<section id=research class=band><div class=workhead><h2>Research</h2><p class=note>I worked with two groups in the University of Florida’s Department of Biostatistics.</p></div><div class=entries>
+<div class=entry><small>October 2025 – June 2026</small><h3>Mind in Motion</h3><strong>Advisor · Dr. Arkaprava Roy</strong><p>How much does a 400-meter walk tell us about someone’s daily activity? I matched walking tests with step counts from wearable sensors across 305 visits by older adults.</p><p>People who walked faster during the test tended to take more steps in daily life. Whether step counts declined over time was harder to tell. The answer changed depending on which variables I included in the model.</p><a href="https://www.overleaf.com/read/xgphwrkhzsqq#7b8d4d" rel="noopener noreferrer" target="_blank">Read my report on Overleaf</a></div>
+<div class=entry><small>November 2025 – June 2026</small><h3>Single-cell genomics</h3><strong>Advisor · Dr. Feifei Xiao</strong><p>I worked with two measurements from tumor cells. One tells us which genes a cell is expressing. The other tells us which regions of its DNA are accessible. I used both to study groups of cells with different DNA copy numbers.</p><p>I also reviewed methods for detecting structural variants in long sequencing reads. In Ribbon, I inspected how individual reads aligned to the reference to see whether they supported each candidate variant.</p><div class=meta>scRNA-seq · scATAC-seq · Ribbon</div></div></div></section>
+<section id=experience><div class=workhead><h2>Internships</h2></div><div class=entries>
+<div class=entry><small>June – August 2026 / Shanghai</small><h3>Tianjin Trust</h3><strong>Investment Analytics Intern</strong><p>I used Python to compare companies within the same industry. I pulled more than 20 measures from financial statements, including debt, profitability and cash flow, to help the team assess credit risk.</p><p>I also automated checks for incomplete transaction records and measured downside risk using maximum drawdown.</p></div>
+<div class=entry><small>June – August 2025 / Shanghai</small><h3>Lord Abbett China</h3><strong>Quantitative Analysis Research Intern</strong><p>I backtested equity strategies on more than a decade of data. I checked how well factor scores predicted the ranking of stock returns in quiet and volatile markets.</p><p>Using constrained optimization, I studied how portfolio rules changed returns, turnover and drawdowns.</p></div></div></section>
+<section id=about class=workhead><h2>Education</h2><div class=entries><div class=entry><small>Expected May 2028</small><h3>Georgia Institute of Technology</h3><strong>B.S. in Mathematics</strong><p>Concentration in Mathematical Foundations in Data Science. Minor in Computing and Artificial Intelligence.</p><div class=meta><b>GPA 4.00/4.00</b> · Faculty Honors · Fall 2026</div></div>
+<div class=entry><small>September 2024 – June 2026</small><h3>University of Florida</h3><strong>Undergraduate studies in Data Science</strong><p>My first research experience was at UF, studying how people move in daily life and how gene activity varies across tumor cells.</p><div class=meta><b>GPA 3.74/4.00</b> · Dean’s List · Spring 2025, Fall 2025, Spring 2026</div></div></div></section>
+
+<section id="contact"><h2>Get in touch</h2><div><p>I’m looking for summer internships and undergraduate research opportunities in applied statistics, machine learning and quantitative finance.</p>
+<div class="links"><a href="mailto:chenyiwen@gatech.edu">chenyiwen@gatech.edu</a><a href="https://www.linkedin.com/in/yiwenchenxxx/">LinkedIn</a><a href="https://github.com/YiwenChenXXX">GitHub</a></div></div></section>
+</main><footer>Yiwen Chen <a href="#top">Back to top</a></footer>
+<script src="surface.js"></script></body></html>

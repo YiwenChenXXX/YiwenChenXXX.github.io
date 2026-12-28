@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VEILFALL</title>
+<link rel="stylesheet" href="style.css">
+<main id="titleScreen">
+ <canvas id="vista" aria-hidden="true"></canvas>
+ <button id="language" hidden>中文 / EN</button>
+ <div class="front">
+ <h1>VEILFALL</h1>
+ <div id="languageChoice">
+ <div class="prompt">选择语言　/　LANGUAGE</div>
+ <button lang="zh-CN" id="zh">简体中文</button><button lang="en" id="en">English</button>
+ </div>
+ <div id="titleMenu" hidden>
+ <button id="story"></button>
+ <button id="daily"></button>
+ <button id="rules"></button>
+ <div id="chronicle"></div>
+ </div>
+ </div><footer>V 1.1</footer>
+</main>
+<main id="home" hidden>
+<header><h1>VEILFALL</h1><nav id="tabs"></nav><span id="wallet"></span></header>
+<div id="scene"></div><div id="dock"></div>
+</main>
+<main id="battle" hidden>
+<header><button id="world">‹ 舆图</button><strong id="place"></strong><b id="hp"></b><b id="gold"></b><b id="num"></b>
+<button id="guide">妖录</button><button id="book"></button><button id="help">?</button><button id="reset" title="重新开始">↻</button></header>
+<section>
+<aside><button id="start"></button><div class="pair"><button id="pause">Ⅱ</button><button id="speed">1×</button></div>
+<button id="trial" hidden>试炼</button><div id="cards"></div><button id="skill"></button></aside>
+<div class="map"><canvas id="board" width="1700" height="1120"></canvas>
+<div id="detail"></div><div id="toast" hidden></div></div>
+<div id="items" aria-label="随身符宝"></div></section>
+<div id="forecast"><span id="status"></span><span id="next"></span></div>
+</main>
+<div id="modal" hidden><article id="content"></article></div>
+<script src="engine.js"></script><script src="locale.js"></script><script src="village.js"></script><script src="game.js"></script><script src="campaign.js"></script><script src="title.js"></script><script src="vista.js"></script></html>
