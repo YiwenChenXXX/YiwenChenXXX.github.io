@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陈奕文 | 佐治亚理工学院数学专业</title>
+<meta name="description" content="陈奕文的个人主页，介绍在佐治亚理工学院和佛罗里达大学的学习经历、科研、金融实习及个人项目。">
+<link rel="stylesheet" href="home.css">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<style>
+nav .language{color:var(--blue);font-weight:600;white-space:nowrap}
+html:lang(zh) body{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+html:lang(zh) p{line-height:1.8;text-wrap:pretty}
+html:lang(zh) :is(h1,h2,h3,small){letter-spacing:normal}
+@media(max-width:820px){nav{position:relative}nav .language{position:absolute;right:0;top:32px}nav a{white-space:nowrap}}
+@media(max-width:460px){nav{font-size:clamp(11px,3.1vw,14px);justify-content:space-between;column-gap:4px}}
+</style></head>
+<body id="top">
+<nav aria-label="主导航"><a class="brand" href="#top" aria-label="陈奕文主页">YC<span>.</span></a>
+<a href="#projects">项目</a><a href="#research">科研</a><a href="#experience">实习</a><a href="#about">教育</a><a href="#contact">联系</a><a class="language" lang="en" hreflang="en" href="./">English</a></nav>
+<main>
+<header>
+<div class="intro">
+<small>佐治亚理工学院 &nbsp; / &nbsp; 美国亚特兰大</small>
+<h1>陈奕文</h1>
+<p class="lead">你好，我是奕文，也可以叫我 Fiona。</p>
+<p>我在佐治亚理工学院读大三，主修<strong>数学</strong>，专业方向是<strong>数据科学的数学基础</strong>，辅修<strong>计算机与人工智能</strong>。</p>
+<p>转学前，我在佛罗里达大学的两个课题组做研究，分别分析老年人的日常活动数据和肿瘤细胞的基因组数据。过去两个暑假，我在上海实习，做过多因子选股回测和企业信用风险建模。</p>
+<p>我正在寻找应用统计、机器学习和量化金融方向的暑期实习和本科科研机会。</p>
+<div class="links"><span style="user-select:all">chenyiwen@gatech.edu</span><a href="https://www.linkedin.com/in/yiwenchenxxx/">LinkedIn</a><a href="https://github.com/YiwenChenXXX">GitHub</a></div>
+</div>
+<canvas aria-hidden="true"></canvas>
+</header>
+<section id="projects">
+<h2>个人项目</h2>
+<div class="pair">
+<article id="receptive">
+<a class="visual paper" href="receptive/index.html" aria-label="打开 Receptive 交互实验"><img src="study.png" alt="同一张图像上的 Grad-CAM 掩膜和两种对照掩膜"></a>
+<small>计算机视觉 &nbsp; / &nbsp; PyTorch、React</small>
+<h3>Receptive</h3>
+<p>Grad-CAM 标亮了一张图里的某个区域，模型做判断时到底有多依赖它？第一次做实验时，我发现随机遮住一些分散的像素，准确率反而降得更多。</p>
+<p>我想知道，掩膜的形状会不会影响结果。于是我保留原来的形状，只把掩膜移到图中另一个位置。你可以在实验页里选一张图，看看两种对照方法下模型的预测有什么变化。</p>
+<div class="links"><a class="action" href="receptive/index.html">打开交互实验（英文）</a><a href="Studio.png">查看工作台截图</a></div>
+<details><summary>实验设计与结果</summary><p>我用 1,000 张 CIFAR-10 图像测试了两个预训练模型。遮住 30% 的像素时，ResNet-20 在 Grad-CAM 掩膜下的准确率为 36.3%，平移掩膜后为 65.5%，相差 29.2 个百分点。VGG-11 BN 的差距只有 0.2 个百分点，95% 置信区间包含零。</p><p>在线实验页提供六张示例图的预测结果，也可以下载配对分析数据。在本地的 PyTorch 工作台里，我还能上传新图片，对比 Grad-CAM、积分梯度和显著图。</p></details>
+</article>
+<article id="veilfall">
+<a class="visual" href="game/index.html" aria-label="打开 VEILFALL"><img src="game/world.png" alt="VEILFALL 世界地图"><span>VEILFALL</span></a>
+<small>游戏开发 &nbsp; / &nbsp; JavaScript、Canvas</small>
+<h3>VEILFALL</h3>
+<p>VEILFALL 是我做的一款中英双语肉鸽塔防游戏。七个地区的首领和妖怪取材于各地神话，从中国的青龙、日本的八岐大蛇，到北欧神话里的巨狼芬里尔。</p>
+<p>打败首领后，你可以带着它的能力开始下一局。收复的领地也可以自己规划。建粮仓能多拿起始金币，升级哨所则能增加初始护甲。</p>
+<div class="links"><a class="action" href="game/index.html">开始游戏</a><a href="https://github.com/YiwenChenXXX/VEILFALL">查看 GitHub 源码</a></div>
+<details><summary>「每日同局」是怎么做的</summary><p>我希望玩家换个阵容再试一次时，遇到的还是同一批敌人。为此，我用日期作为随机种子，分别生成敌情和奖励。无论重抽多少次奖励，后续精英敌人和试炼的顺序都不变。</p></details>
+<details><summary>玩法与操作</summary><p>选择语言后，进入远征或每日同局。按 1、2、3 选塔，点击路边的加号建塔。空格键开始或暂停，按 F 可以让敌人减速。建议用电脑游玩。</p></details>
+</article></div>
+</section>
+<section id=research class=band><div class=workhead><h2>科研经历</h2><p class=note>我在佛罗里达大学生物统计系参与了两个课题。</p></div><div class=entries>
+<div class=entry><small>2025 年 10 月至 2026 年 6 月</small><h3>Mind in Motion · 步速与日常活动量</h3><strong>导师 · Arkaprava Roy 博士</strong><p>老年人在 400 米步行测试中的步速，和他们平时每天走多少步有关系吗？我把加速度计记录和步行测试结果按访视时间配对，整理出 305 条访视记录。考虑到同一位参与者会多次接受测试，我拟合了五个线性混合效应模型，为每人设置随机截距。</p>
+<p>步速较快的参与者，日常步数通常也更多。身体功能较弱的一组每天走得较少。至于步数是否随时间下降，不同模型给出的结论并不一致。</p><a href="https://www.overleaf.com/read/xgphwrkhzsqq#7b8d4d" rel="noopener noreferrer" target="_blank">在 Overleaf 阅读英文报告</a></div>
+<div class=entry><small>2025 年 11 月至 2026 年 6 月</small><h3>单细胞基因组学</h3><strong>导师 · Feifei Xiao 博士</strong><p>我用聚类分析研究 DNA 拷贝数不同的肿瘤细胞群，并整合两类单细胞测序数据，对照基因表达水平和染色质可及性。</p><p>我还调研了如何从长读长测序数据中识别结构变异，并用 Ribbon 逐条查看测序读段与参考基因组的比对结果，判断哪些读段支持候选变异。</p><div class=meta>scRNA-seq · scATAC-seq · Ribbon</div></div></div></section>
+<section id=experience><div class=workhead><h2>实习经历</h2></div><div class=entries>
+<div class=entry><small>2026 年 6 月至 8 月 / 上海</small><h3>天津信托</h3><strong>投资分析实习生</strong><p>我用 Python 从企业财报中计算了 20 多项指标，方便投资团队把一家公司的负债水平、盈利能力和现金流与同行做比较。</p>
+<p>我用主成分分析和逻辑回归评估企业信用恶化的风险，并把同行业的比较结果整理成风险评分，供团队初筛项目。</p>
+<details><summary>财务数据与风险监测</summary><p>建模前，我对极端值做了缩尾处理，将各项指标标准化，再检查指标之间的相关性。</p><p>我还写了脚本，自动检查交易记录中的缺失值和不一致项，跟踪滚动收益率、波动率、最大回撤及相对行业表现。</p></details></div>
+<div class=entry><small>2025 年 6 月至 8 月 / 上海</small><h3>Lord Abbett China</h3><strong>量化分析研究实习生</strong><p>我用 Python 搭建了多因子选股回测流程，用十多年的股票数据检验两个问题。因子得分高的股票，后续收益排名是否也更靠前？市场波动较大时，这种关系还成立吗？</p>
+<p>我用凸优化求解投资组合权重，再逐一调整约束条件，比较组合收益、换手率和最大回撤的变化。</p>
+<details><summary>如何检验选股因子</summary><p>我用截面回归估计因子收益，用协方差矩阵评估组合风险。为了减少信号重叠，我对因子做了正交化处理，再比较不同市场波动水平下的样本外秩相关系数（Rank IC）。</p></details></div></div></section>
+<section id=about class=workhead><h2>教育背景</h2><div class=entries><div class=entry><small>预计 2028 年 5 月毕业</small><h3>佐治亚理工学院</h3><strong>数学专业 · 理学学士在读</strong><p>专业方向为数据科学的数学基础，辅修计算机与人工智能。</p><div class=meta><b>GPA 4.00/4.00</b> · Faculty Honors · 2026 年秋季</div></div>
+<div class=entry><small>2024 年 9 月至 2026 年 6 月</small><h3>佛罗里达大学</h3><strong>数据科学专业 · 本科阶段，后转入佐治亚理工学院</strong><div class=meta><b>GPA 3.74/4.00</b> · 院长名单 · 2025 年春季、秋季及 2026 年春季</div></div></div></section>
+
+<section id="contact"><h2>联系我</h2><div><div class="links"><span style="user-select:all">chenyiwen@gatech.edu</span><a href="https://www.linkedin.com/in/yiwenchenxxx/">LinkedIn</a><a href="https://github.com/YiwenChenXXX">GitHub</a></div></div></section>
+</main><footer>陈奕文 <a href="#top">回到顶部</a></footer>
+<script src="surface.js"></script></body></html>
